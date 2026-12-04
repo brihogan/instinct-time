@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+  <iq:application id="e1d7a8e7af5c480e9e8faaa969b12bf6" type="watchface"
+                  name="@Strings.AppName" entry="InstinctApp"
+                  launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.2.0">
+    <iq:products>
+      <iq:product id="instinct3solar45mm"/>
+    </iq:products>
+    <iq:permissions/>
+    <iq:languages>
+      <iq:language>eng</iq:language>
+    </iq:languages>
+    <iq:barrels/>
+  </iq:application>
+</iq:manifest>
